@@ -3,71 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <title>Awais Ahmad - CV</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #eef2f7;
+        }
+
+        .sidebar {
+            background-color: #0d6efd;
+            color: white;
+            padding: 30px;
+            min-height: 100vh;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        .section-title {
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .card {
+            border: none;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .progress {
+            height: 20px;
+            background-color: #ffffff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #212529;
+            color: white;
+        }
+    </style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Awais Ahmad</h1>
-        <p>Email: 23pwcse2331@uetpeshawar.edu.pk</p>
-        <p>Phone: +923124097178</p>
-        <p>Address: Peshawar, Pakistan</p>
-    </header>
+<div class="container-fluid">
+    <div class="row">
 
-    <hr>
+        <!-- Sidebar -->
+        <div class="col-md-4 sidebar text-center">
+            <img src="awais.jpeg" alt="Awais Ahmad" class="profile-img">
+            <h2>Awais Ahmad</h2>
+            <p>Computer Systems Engineering Student</p>
 
-    <section>
-        <h2>Profile</h2>
-        <p>A motivated student with strong interest in Embedded Systems and App Development.</p>
-    </section>
+            <hr>
 
-    <section>
-        <h2>Education</h2>
-        <h3>Bachelor of Science in Computer Systems Engineering</h3>
-        <p>University of Engineering and Technology Peshawar (2023 – Present)</p>
-        <p>Relevant Courses: Web Development, Data Structures, Database Systems</p>
-    </section>
+            <p><i class="bi bi-envelope-fill"></i> 23pwcse2331@uetpeshawar.edu.pk</p>
+            <p><i class="bi bi-telephone-fill"></i> +923124097178</p>
+            <p><i class="bi bi-geo-alt-fill"></i> Peshawar, Pakistan</p>
 
-    <section>
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML5</li>
-            <li>Basic CSS</li>
-            <li>JavaScript</li>
-            <li>Flutter</li>
-            <li>Embedded systems Fundamentals</li>
-            <li>C/CPP Programming</li>
-            <li>Arduino Programming</li>
-        </ul>
-    </section>
+            <hr>
 
-    <section>
-        <h2>Projects</h2
-            >
-      <ul> <li>RC Robot Vehicle using Arduino</li>
-<li>2048 Game in C</li>
-<li>Automatic Tank Re-Filler (Arduino Project)</li>
-<li>Automatic turning solar pane</li>
-        <li>Developed a simple website using HTML5.</li>
-        </ul> 
-    </section>
+            <h5 class="mt-4">Core Skills</h5>
 
-    <section>
-        <h2>Experience</h2>
-        <p>Intern – Tech Pioneers (2025)</p>
-        <ul>
-            <li>Assisted in website updates</li>
-            <li>Worked with development team</li>
-        </ul>
-    </section>
+            <p class="text-start">HTML</p>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-warning text-dark fw-bold" style="width: 85%;">85%</div>
+            </div>
 
-    <section>
-        <h2>References</h2>
-        <p>Available upon request.</p>
-    </section>
+            <p class="text-start">C/C++</p>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-success fw-bold" style="width: 80%;">80%</div>
+            </div>
 
-    <footer>
-        <p>&copy; 2026 Awais Ahmad</p>
-    </footer>
+            <p class="text-start">Arduino</p>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-info fw-bold" style="width: 75%;">75%</div>
+            </div>
+
+            <p class="text-start">Flutter</p>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-danger fw-bold" style="width: 70%;">70%</div>
+            </div>
+
+        </div>
+
+        <!-- Main Content -->
+        <div class="col-md-8 main-content">
+
+            <div class="card shadow p-4">
+                <h3 class="section-title">Profile</h3>
+                <p>
+                    Motivated Computer Systems Engineering student with strong interest in Embedded Systems and App Development.
+                    Passionate about building hardware and software integrated solutions.
+                </p>
+            </div>
+
+            <div class="card shadow p-4">
+                <h3 class="section-title">Education</h3>
+                <h5>Bachelor of Science in Computer Systems Engineering</h5>
+                <p>University of Engineering and Technology Peshawar (2023 – Present)</p>
+                <p><strong>Relevant Courses:</strong> Web Development, Data Structures, Database Systems</p>
+            </div>
+
+            <div class="card shadow p-4">
+                <h3 class="section-title">Projects</h3>
+                <ul>
+                    <li>RC Robot Vehicle using Arduino</li>
+                    <li>2048 Game in C</li>
+                    <li>Automatic Tank Re-Filler (Arduino)</li>
+                    <li>Automatic Turning Solar Panel</li>
+                    <li>Developed a Simple Website using HTML5</li>
+                </ul>
+            </div>
+
+            <div class="card shadow p-4">
+                <h3 class="section-title">Experience</h3>
+                <h5>Intern – Tech Pioneers (2025)</h5>
+                <ul>
+                    <li>Assisted in website updates</li>
+                    <li>Worked with development team</li>
+                    <li>Participated in embedded system testing</li>
+                </ul>
+            </div>
+
+            <div class="card shadow p-4">
+                <h3 class="section-title">Achievements</h3>
+                <ul>
+                    <li>Completed multiple Arduino-based automation projects</li>
+                    <li>Participated in university technical workshops</li>
+                    <li>Strong problem-solving and debugging skills</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 Awais Ahmad
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
